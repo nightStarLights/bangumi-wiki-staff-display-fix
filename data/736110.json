@@ -1,0 +1,32 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:7094",
+          "text": "Nhato"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:9649",
+          "text": "Otographic Music"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Nhato\n厂牌：《Otographic Music》"
+  },
+  "subjectId": 736110,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-02T11:34:36.693Z"
+  }
+}
