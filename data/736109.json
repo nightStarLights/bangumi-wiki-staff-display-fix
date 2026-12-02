@@ -1,0 +1,32 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:9649",
+          "text": "Otographic Music"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:68135",
+          "text": "Kazusa"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Kazusa\n厂牌：《Otographic Music》"
+  },
+  "subjectId": 736109,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-02T11:33:30.611Z"
+  }
+}
