@@ -119,6 +119,13 @@
             "ref": null,
             "text": "NECROSiS"
           }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "KO3"
+          }
         }
       ]
     }
@@ -128,18 +135,18 @@
       {
         "type": "person",
         "person": {
-          "ref": "p:79884",
+          "ref": null,
           "text": "WE DIE YOUNG"
         }
       }
     ]
   },
   "rawPatches": {
-    "editor": "艺术家：Lactar1uz(1)、SMWLAYY(2)、YUKIYANAGI(3)、crp.(4)、NGHTHYP(5)、Autodepth(6)、rejection(7)、Vishnu Okuno(8)、The Herb Shop(9)、ZiXS(10)、NECROSiS(11)\n厂牌：WE DIE YOUNG"
+    "editor": "艺术家：Lactar1uz(1)、SMWLAYY(2)、YUKIYANAGI(3)、crp.(4)、NGHTHYP(5)、Autodepth(6)、rejection(7)、Vishnu Okuno(8)、The Herb Shop(9)、ZiXS(10)、NECROSiS(11)、KO3(11)\n厂牌：WE DIE YOUNG"
   },
   "_meta": {
     "submittedBy": "459115",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-05T11:07:13.763Z"
+    "submittedAt": "2026-12-05T11:07:31.025Z"
   }
 }
