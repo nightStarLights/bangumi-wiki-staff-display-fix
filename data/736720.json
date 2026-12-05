@@ -1,0 +1,23 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Kakuly"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Kakuly"
+  },
+  "subjectId": 736720,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-05T10:56:22.193Z"
+  }
+}
