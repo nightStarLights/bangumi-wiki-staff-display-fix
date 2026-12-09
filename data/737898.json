@@ -1,0 +1,39 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:74090",
+          "text": "RockRiverRecords"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "T-House1"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Mirral"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：T-House1、Mirral\n厂牌：RockRiverRecords"
+  },
+  "subjectId": 737898,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-09T16:24:39.928Z"
+  }
+}
