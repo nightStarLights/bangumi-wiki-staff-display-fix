@@ -1,4 +1,5 @@
 {
+  "subjectId": 738065,
   "trackCredits": {
     "1.1": {
       "artist": [
@@ -98,10 +99,9 @@
   "rawPatches": {
     "editor": "艺术家：Vanguard Sound(1,2)、Rabbit J(1,2)、Kinoko蘑菇(1)\n作词：Kinoko蘑菇(1)\n作曲：Rabbit J\n乐器-鼓：Patrick_眭逸凡\n厂牌：Vanguard Sound\n录音-鼓录音：金宵 @Novaspaxe"
   },
-  "subjectId": 738065,
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-10T09:22:12.857Z"
+    "submittedAt": "2026-12-10T09:22:21.973Z"
   }
 }
