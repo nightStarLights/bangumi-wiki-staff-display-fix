@@ -1,12 +1,511 @@
 {
   "subjectId": 738015,
-  "trackCredits": {},
+  "trackCredits": {
+    "1.1": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:102404",
+            "text": "廉"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:102404",
+            "text": "廉"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:102404",
+            "text": "廉"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:92134",
+            "text": "mopi"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:92134",
+            "text": "mopi"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:5899",
+            "text": "下村陽子"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:92134",
+            "text": "mopi"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:5899",
+            "text": "下村陽子"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "小原琉生"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:8276",
+            "text": "大川茂伸"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:66480",
+            "text": "朝比奈健人"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41183",
+            "text": "ヰ世界情緒"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ]
+    },
+    "1.10": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ]
+    },
+    "1.11": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55759",
+            "text": "香椎モイミ"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:66480",
+            "text": "朝比奈健人"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "lyricist": [
+        {
+          "parts": [
+            {
+              "ref": "p:56220",
+              "text": "Aira"
+            },
+            "（Dream Monster）"
+          ]
+        }
+      ],
+      "composer": [
+        {
+          "parts": [
+            {
+              "ref": "p:56220",
+              "text": "Aira"
+            },
+            "（Dream Monster）"
+          ]
+        }
+      ],
+      "arranger": [
+        {
+          "parts": [
+            {
+              "ref": "p:56220",
+              "text": "Aira"
+            },
+            "（Dream Monster）"
+          ]
+        }
+      ]
+    },
+    "1.12": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:68490",
+            "text": "笹川真生"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:68490",
+            "text": "笹川真生"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:68490",
+            "text": "笹川真生"
+          }
+        }
+      ]
+    },
+    "1.13": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:71342",
+            "text": "フロクロ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:71342",
+            "text": "フロクロ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:71342",
+            "text": "フロクロ"
+          }
+        }
+      ]
+    },
+    "1.14": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:73509",
+            "text": "rinri"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:73509",
+            "text": "rinri"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:73509",
+            "text": "rinri"
+          }
+        }
+      ]
+    },
+    "1.15": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:11054",
+            "text": "Lemm"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:11054",
+            "text": "Lemm"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:42566",
+          "text": "れおえん"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84123",
+          "text": "PHENOMENON RECORD"
+        }
+      }
+    ]
+  },
   "rawPatches": {
-    "editor": "艺术家：ヰ世界情緒\n声乐：ヰ世界情緒\n插图：れおえん、ヰ世界情緒\n厂牌：PHENOMENON RECORD"
+    "editor": "艺术家：ヰ世界情緒\n作词：廉(1)、mopi(2)、小原琉生(3)、ヰ世界情緒(4)、香椎モイミ(5-7,9-11)、Aira（Dream Monster）(8)、笹川真生(12)、フロクロ(13)、rinri(14)\n作曲：廉(1)、mopi(2)、下村陽子(2)、大川茂伸(3)、香椎モイミ(4-7,9-11)、Aira（Dream Monster）(8)、笹川真生(12)、フロクロ(13)、rinri(14)、Lemm(15)\n编曲：廉(1)、mopi(2)、下村陽子(2)、朝比奈健人(3,11)、香椎モイミ(4-7,9-11)、Aira（Dream Monster）(8)、笹川真生(12)、フロクロ(13)、rinri(14)、Lemm(15)\n声乐：ヰ世界情緒\n插图：れおえん、ヰ世界情緒\n厂牌：PHENOMENON RECORD"
   },
   "_meta": {
     "submittedBy": "459115",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-10T05:30:41.558Z"
+    "submittedAt": "2026-12-10T05:33:09.123Z"
   }
 }
