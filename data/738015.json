@@ -1,0 +1,57 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:42566",
+          "text": "れおえん"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "PHENOMENON RECORD"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：ヰ世界情緒\n声乐：ヰ世界情緒\n插图：れおえん、ヰ世界情緒\n厂牌：PHENOMENON RECORD"
+  },
+  "subjectId": 738015,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-10T05:25:51.681Z"
+  }
+}
