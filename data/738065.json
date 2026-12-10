@@ -1,0 +1,107 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:11210",
+            "text": "Vanguard Sound"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:85781",
+            "text": "Rabbit J"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:40208",
+            "text": "Kinoko蘑菇"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:40208",
+            "text": "Kinoko蘑菇"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:11210",
+            "text": "Vanguard Sound"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:85781",
+            "text": "Rabbit J"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11210",
+          "text": "Vanguard Sound"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:85781",
+          "text": "Rabbit J"
+        }
+      }
+    ],
+    "instrument": [
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "Patrick_眭逸凡"
+        },
+        "inst": "鼓"
+      }
+    ],
+    "recording": [
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "金宵"
+          },
+          " @Novaspaxe",
+          " (鼓录音)"
+        ]
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Vanguard Sound(1,2)、Rabbit J(1,2)、Kinoko蘑菇(1)\n作词：Kinoko蘑菇(1)\n作曲：Rabbit J\n乐器-鼓：Patrick_眭逸凡\n厂牌：Vanguard Sound\n录音-鼓录音：金宵 @Novaspaxe"
+  },
+  "subjectId": 738065,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-10T09:22:12.857Z"
+  }
+}
