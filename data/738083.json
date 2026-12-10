@@ -1,0 +1,77 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "HONK THE HORN"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "HONK THE HORN"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:70877",
+          "text": "RK Music"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Jun Takigawa"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Jun Takigawa"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Jun Takigawa"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "A4/えーじ"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：HONK THE HORN\n作词：Jun Takigawa\n作曲：Jun Takigawa\n编曲：Jun Takigawa\n声乐：HONK THE HORN\n插图：《A4/えーじ》\n厂牌：《RK Music》"
+  },
+  "subjectId": 738083,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-10T12:12:57.599Z"
+  }
+}
