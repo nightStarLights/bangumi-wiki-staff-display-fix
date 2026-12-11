@@ -1,0 +1,271 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "producer": [
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "Steven Tang"
+          },
+          " (音乐监制)"
+        ]
+      },
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "SmileL"
+          },
+          " (音乐监制)"
+        ]
+      },
+      {
+        "parts": [
+          {
+            "ref": "p:101304",
+            "text": "ShawWZ"
+          },
+          " (音乐监制)"
+        ]
+      }
+    ],
+    "label": [
+      {
+        "parts": [
+          {
+            "ref": "p:63745",
+            "text": "Sony Music Labels"
+          },
+          " Inc."
+        ]
+      }
+    ],
+    "custom-出品": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "鸣潮先约电台"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "LEO"
+        }
+      },
+      {
+        "parts": [
+          {
+            "ref": "p:14376",
+            "text": "Lotus Juice"
+          },
+          " (说唱作词)"
+        ]
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "LEO"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "parts": [
+          {
+            "ref": "p:14376",
+            "text": "Lotus Juice"
+          },
+          " (说唱)"
+        ]
+      },
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "LEO"
+          },
+          " (演唱)"
+        ]
+      },
+      {
+        "parts": [
+          {
+            "ref": "p:88077",
+            "text": "MOMONADY"
+          },
+          " (演唱)"
+        ]
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:35940",
+          "text": "ALI"
+        }
+      }
+    ],
+    "instrument": [
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "AIICHIRO CESAR"
+        },
+        "inst": "吉他"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "Ryozo Obayashi"
+        },
+        "inst": "贝斯"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "JIN INOUE"
+        },
+        "inst": "钢琴"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "JIN INOUE"
+        },
+        "inst": "键盘"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "BOBO"
+        },
+        "inst": "鼓"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "Akihiro Nagata"
+        },
+        "inst": "小号"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "YOSHIO"
+        },
+        "inst": "长号"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "Hitoshi Yaka"
+        },
+        "inst": "中音萨克斯"
+      },
+      {
+        "type": "instrument_credit",
+        "person": {
+          "ref": null,
+          "text": "Hitoshi Yaka"
+        },
+        "inst": "次中音萨克斯"
+      }
+    ],
+    "chorus": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:88077",
+          "text": "MOMONADY"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Stephanie"
+        }
+      }
+    ],
+    "recording": [
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "Fumiaki Unehara"
+          },
+          " (Studio Matryoshka)"
+        ]
+      }
+    ],
+    "mixing": [
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "Fumiaki Unehara"
+          },
+          " (Studio Matryoshka)"
+        ]
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Takeo Kira (Temas Mastering Studio)"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:74336",
+          "text": "吉良武男"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "parts": [
+          {
+            "ref": "p:35940",
+            "text": "ALI"
+          },
+          " feat. ",
+          {
+            "ref": "p:14376",
+            "text": "Lotus Juice"
+          }
+        ]
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人-音乐监制：Steven Tang、SmileL、ShawWZ (Lucien X)\n艺术家：ALI feat. Lotus Juice\n作词：LEO\n作词-说唱作词：Lotus Juice\n作曲：LEO\n编曲：ALI\n声乐-说唱：Lotus Juice\n声乐-演唱：LEO、MOMONADY\n乐器-吉他：AIICHIRO CESAR\n乐器-贝斯：Ryozo Obayashi\n乐器-钢琴：JIN INOUE\n乐器-键盘：JIN INOUE\n乐器-鼓：BOBO\n乐器-小号：Akihiro Nagata\n乐器-长号：YOSHIO\n乐器-中音萨克斯：Hitoshi Yaka\n乐器-次中音萨克斯：Hitoshi Yaka\n混音：Fumiaki Unehara (Studio Matryoshka)\n母带制作：Takeo Kira (Temas Mastering Studio)、吉良武男\n厂牌：《Sony Music Labels Inc.》 (Sony Music Labels)\n和声：MOMONADY、Stephanie\ncustom-出品：鸣潮先约电台\n录音：Fumiaki Unehara (Studio Matryoshka)"
+  },
+  "subjectId": 738427,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-11T18:55:24.626Z"
+  }
+}
