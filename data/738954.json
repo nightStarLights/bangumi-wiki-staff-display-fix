@@ -1,0 +1,41 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:20157",
+          "text": "MYTH & ROID"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:9559",
+          "text": "hotaru"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:8983",
+          "text": "Tom-H@ck"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：《MYTH & ROID》\n作词：hotaru\n作曲：《Tom-H@ck》"
+  },
+  "subjectId": 738954,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T20:44:33.966Z"
+  }
+}
