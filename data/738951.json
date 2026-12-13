@@ -1,4 +1,5 @@
 {
+  "subjectId": 738951,
   "trackCredits": {
     "1.1": {
       "artist": [
@@ -748,21 +749,14 @@
             "ref": "p:100020",
             "text": "陈达飞"
           }
-        },
+        }
+      ],
+      "vocal": [
         {
           "type": "person",
           "person": {
             "ref": null,
             "text": "Conny Kollet"
-          }
-        }
-      ],
-      "composer": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:100020",
-            "text": "陈达飞"
           }
         }
       ],
@@ -772,6 +766,15 @@
           "person": {
             "ref": null,
             "text": "夏月萌"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:100020",
+            "text": "陈达飞"
           }
         }
       ]
@@ -784,21 +787,14 @@
             "ref": "p:100020",
             "text": "陈达飞"
           }
-        },
+        }
+      ],
+      "vocal": [
         {
           "type": "person",
           "person": {
             "ref": null,
             "text": "Conny Kollet"
-          }
-        }
-      ],
-      "composer": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:100020",
-            "text": "陈达飞"
           }
         }
       ],
@@ -808,6 +804,15 @@
           "person": {
             "ref": null,
             "text": "夏月萌"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:100020",
+            "text": "陈达飞"
           }
         }
       ]
@@ -1226,14 +1231,12 @@
       ]
     }
   },
-  "epinfo": {},
   "rawPatches": {
-    "editor": "艺术家：陈达飞(1-61)、Conny Kollet(38,39)\n作词：夏月萌(38,39)\n作曲：陈达飞(1-58)"
+    "editor": "艺术家：陈达飞(1-61)\n声乐：Conny Kollet(38,39)\n作词：夏月萌(38,39)\n作曲：陈达飞(1-58)"
   },
-  "subjectId": 738951,
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-13T20:21:49.923Z"
+    "submittedAt": "2026-12-13T20:22:41.837Z"
   }
 }
