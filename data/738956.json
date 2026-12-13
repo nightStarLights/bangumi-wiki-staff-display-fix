@@ -1,4 +1,5 @@
 {
+  "subjectId": 738956,
   "trackCredits": {
     "1.1": {
       "artist": [
@@ -74,15 +75,6 @@
       ]
     },
     "1.2": {
-      "artist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:100020",
-            "text": "陈达飞"
-          }
-        }
-      ],
       "composer": [
         {
           "type": "person",
@@ -94,14 +86,12 @@
       ]
     }
   },
-  "epinfo": {},
   "rawPatches": {
-    "editor": "艺术家：松本沙羅(1)、陈达飞(2)\n作词：江奈(1)\n作曲：陈达飞(1,2)\n乐器-Bass：林陽一(1)\n乐器-Drums：林陽一(1)\n乐器-交响乐：国际首席爱乐乐团(1)\n混音：珞叔(1)\n母带制作：珞叔(1)"
+    "editor": "艺术家：松本沙羅(1)\n作词：江奈(1)\n作曲：陈达飞(1,2)\n乐器-Bass：林陽一(1)\n乐器-Drums：林陽一(1)\n乐器-交响乐：国际首席爱乐乐团(1)\n混音：珞叔(1)\n母带制作：珞叔(1)"
   },
-  "subjectId": 738956,
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-13T20:52:39.916Z"
+    "submittedAt": "2026-12-13T20:53:38.418Z"
   }
 }
