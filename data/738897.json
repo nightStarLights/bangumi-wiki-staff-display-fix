@@ -1,0 +1,632 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:9254",
+            "text": "堀江晶太"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:9254",
+            "text": "堀江晶太"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:9254",
+            "text": "堀江晶太"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7930",
+            "text": "田中秀典"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:89278",
+            "text": "PABLO"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "G4CH4"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:89278",
+            "text": "PABLO"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "G4CH4"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "弥之助"
+            },
+            " (AFRO PARKER)"
+          ]
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:69525",
+            "text": "Masayoshi Iimori"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:86938",
+            "text": "Native Rapper"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:69525",
+            "text": "Masayoshi Iimori"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:86938",
+            "text": "Native Rapper"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:64155",
+            "text": "水槽"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:64155",
+            "text": "水槽"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:64155",
+            "text": "水槽"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "AMAMOGU"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "松田純一"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "MILKEY"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "松田純一"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "MILKEY"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Mr. Adventure"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67836",
+            "text": "ケンモチヒデフミ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67836",
+            "text": "ケンモチヒデフミ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67836",
+            "text": "ケンモチヒデフミ"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:83096",
+            "text": "OHTORA"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:83096",
+            "text": "OHTORA"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:60294",
+            "text": "maeshima soshi"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:83096",
+            "text": "OHTORA"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:60294",
+            "text": "maeshima soshi"
+          }
+        }
+      ]
+    },
+    "1.10": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "弥之助"
+            },
+            " (AFRO PARKER)"
+          ]
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Yuzuru Kusugo"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Yuzuru Kusugo"
+          }
+        }
+      ]
+    },
+    "1.11": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ]
+    },
+    "1.12": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "KLOOZ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ]
+    },
+    "1.14": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41184",
+            "text": "春猿火"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ASOBOiSM"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "S-kit"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "S-kit"
+          }
+        }
+      ]
+    },
+    "1.13": {
+      "artist": [
+        {
+          "parts": [
+            {
+              "ref": "p:41184",
+              "text": "春猿火"
+            },
+            " feat. ",
+            {
+              "ref": "p:45429",
+              "text": "Rin音"
+            }
+          ]
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:45429",
+            "text": "Rin音"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:45429",
+            "text": "Rin音"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Taro Ishida"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:45429",
+            "text": "Rin音"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Taro Ishida"
+          }
+        }
+      ],
+      "featured": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:45429",
+            "text": "Rin音"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:69525",
+            "text": "Masayoshi Iimori"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:69525",
+            "text": "Masayoshi Iimori"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avalanche"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "issiki"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:35743",
+          "text": "PHENOMENON RECORD"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：春猿火(1,2,4-6,8-12,14)、春猿火 feat. Rin音(13)\n作词：堀江晶太(1)、田中秀典(2)、春猿火(2)、弥之助 (AFRO PARKER)(4,10)、水槽(5)、AMAMOGU(6)、ケンモチヒデフミ(8)、OHTORA(9)、Avalanche(11)、KLOOZ(12)、Rin音(13)、ASOBOiSM(14)\n作曲：堀江晶太(1)、PABLO(2)、G4CH4(2)、Masayoshi Iimori(3,4)、Native Rapper(4)、水槽(5)、松田純一(6)、MILKEY(6)、Avalanche(7,11,12)、ケンモチヒデフミ(8)、OHTORA(9)、maeshima soshi(9)、Yuzuru Kusugo(10)、Rin音(13)、Taro Ishida(13)、S-kit(14)\n编曲：堀江晶太(1)、PABLO(2)、G4CH4(2)、Masayoshi Iimori(3,4)、Native Rapper(4)、水槽(5)、松田純一(6)、MILKEY(6)、《Mr. Adventure》(6)、Avalanche(7,11,12)、ケンモチヒデフミ(8)、OHTORA(9)、maeshima soshi(9)、Yuzuru Kusugo(10)、Rin音(13)、Taro Ishida(13)、S-kit(14)\n插图：issiki\n厂牌：PHENOMENON RECORD (KAMITSUBAKI STUDIO)\n客串：Rin音(13)"
+  },
+  "subjectId": 738897,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T12:49:15.189Z"
+  }
+}
