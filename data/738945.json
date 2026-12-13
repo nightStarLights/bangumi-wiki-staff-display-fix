@@ -1,0 +1,41 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "成都市风屿文化传播有限公司"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:107354",
+          "text": "闫东炜"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:107354",
+          "text": "闫东炜"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：闫东炜\n作曲：闫东炜\n厂牌：成都市风屿文化传播有限公司"
+  },
+  "subjectId": 738945,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T19:41:38.655Z"
+  }
+}
