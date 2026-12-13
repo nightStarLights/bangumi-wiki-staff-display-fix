@@ -1,0 +1,68 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "label": [
+      {
+        "parts": [
+          {
+            "ref": "p:63745",
+            "text": "Sony Music Labels"
+          },
+          " Inc."
+        ]
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "HITORIE"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:9117",
+          "text": "ヒトリエ"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:92363",
+          "text": "シノダ"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:92363",
+          "text": "シノダ"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:9117",
+          "text": "ヒトリエ"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：HITORIE、ヒトリエ\n作词：シノダ\n作曲：シノダ\n编曲：ヒトリエ\n厂牌：《Sony Music Labels Inc.》 (Sony Music Labels)"
+  },
+  "subjectId": 738942,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T19:05:25.445Z"
+  }
+}
