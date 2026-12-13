@@ -1,0 +1,50 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "TOMO"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11144",
+          "text": "大河内航太"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11144",
+          "text": "大河内航太"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11144",
+          "text": "KOUTAPAI"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：TOMO\n作词：大河内航太 (KOUTAPAI)\n作曲：大河内航太 (KOUTAPAI)\n编曲：KOUTAPAI"
+  },
+  "subjectId": 738950,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T20:00:32.400Z"
+  }
+}
