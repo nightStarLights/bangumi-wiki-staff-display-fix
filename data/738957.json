@@ -132,14 +132,7 @@
           "type": "person",
           "person": {
             "ref": null,
-            "text": "Sam D."
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "Alvarez"
+            "text": "Sam D. Alvarez"
           }
         }
       ],
@@ -148,14 +141,7 @@
           "type": "person",
           "person": {
             "ref": null,
-            "text": "Sam D."
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "Alvarez"
+            "text": "Sam D. Alvarez"
           }
         }
       ]
@@ -281,14 +267,7 @@
           "type": "person",
           "person": {
             "ref": null,
-            "text": "Sam D."
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "Alvarez"
+            "text": "Sam D. Alvarez"
           }
         }
       ],
@@ -297,14 +276,7 @@
           "type": "person",
           "person": {
             "ref": null,
-            "text": "Sam D."
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "Alvarez"
+            "text": "Sam D. Alvarez"
           }
         }
       ]
@@ -1107,11 +1079,11 @@
     ]
   },
   "rawPatches": {
-    "editor": "制作人：Snowight@三界音乐(1,3,6,7)、Soda纯白(2)、碎银子(2,5,8)、一颗狼星(4)\n艺术家：Zhevincia(1)、三无Marblue(2)、SaKy(3,7)、一颗狼星(4)、Eris_白恍(5,8)、Svetlana Berg(6)\n作词：Zhafira Wildhania(1)、方糖(2,5,8)、碎银子(2,4)、Evan(3,7)、一颗狼星(4)、潋蝶(5,8)、Svetlana Berg(6)\n作词-词协力：薯饼(2)\n作曲：Lunatic Parfait(1)、TalanTara(2,5,8)、z1on(3,7)、Snowight@三界音乐(3,7)、一颗狼星(4)、江吾(5,8)、Svetlana Berg(6)、Mikhail Kotov(6)\n编曲：Soda纯白(2)、YK_Lin(2)、z1on@三界音乐(3,7)、一颗狼星(4)、林思毅(5,8)\n声乐：Zhevincia(1)、三无(2)\n乐器-吉他：Dani Susatyo(1)\n乐器-贝斯：Funnyleech(1)\n乐器-键盘：Gakusai Senpai(1)\n乐器-电吉他：YK_Lin(2)\n乐器-鼓：孟祥博(2)\n乐器-小提琴：王晨铭(2)\n乐器-大提琴：Evgeniy Nikolskiy(6)\n乐器-Cello：Evgeniy Nikolskiy(6)\n混音：圈太(2,5,8)、Sam D.(3,7)、Alvarez(3,7)、江刘博文(4)\n母带制作：圈太(2)、Sam D.(3,7)、Alvarez(3,7)\n厂牌：祖龙娱乐\n和声：一颗狼星(4)\ncustom-企划：方糖(2)、叙时(2)、潋蝶(2)\ncustom-和声编写：江吾(2,5,8)、一颗狼星(4)\n录音-和声录制：江吾(2)\ncustom-项目监制：方糖(2)、叙时(2)、潋蝶(2)\ncustom-歌曲监制：方糖(2)、TalanTara(2)、满仓(2)、一颗狼星(2)\ncustom-统筹：碎银子(2)\ncustom-手书：三笠·阿克曼(2)\n录音-鼓录音师：落灀(2)\n录音-鼓录音棚：《31 Studio》(2)\ncustom-乐团：The Great Brilliant Sound Orchestra(2)\n录音-弦乐录音师：阮泽霖(2)\n录音-弦乐录音棚：《2496 Top Music》(2)\ncustom-出品人：方糖(2)\ncustom-出品：龙族卡塞尔之门(2)、卡塞尔(5,8)\ncustom-发行：龙族卡塞尔之门(2)、QQ音乐·新鲜制造工作室(5,8)\n录音：丁筱荷(4)\n录音-录音棚：果果音乐(4)\ncustom-策划：潋蝶(4,5,8)、碎银子(4)、方糖(5,8)\ncustom-监制：潋蝶(4,5,8)、方糖(5,8)、一颗狼星(5,8)\ncustom-协力：江吾(5,8)、满仓(5,8)、李歪歪(5,8)\n录音-录制：江吾(5,8)\n录音-人声录音棚：Morerare工作室(5,8)"
+    "editor": "制作人：Snowight@三界音乐(1,3,6,7)、Soda纯白(2)、碎银子(2,5,8)、一颗狼星(4)\n艺术家：Zhevincia(1)、三无Marblue(2)、SaKy(3,7)、一颗狼星(4)、Eris_白恍(5,8)、Svetlana Berg(6)\n作词：Zhafira Wildhania(1)、方糖(2,5,8)、碎银子(2,4)、Evan(3,7)、一颗狼星(4)、潋蝶(5,8)、Svetlana Berg(6)\n作词-词协力：薯饼(2)\n作曲：Lunatic Parfait(1)、TalanTara(2,5,8)、z1on(3,7)、Snowight@三界音乐(3,7)、一颗狼星(4)、江吾(5,8)、Svetlana Berg(6)、Mikhail Kotov(6)\n编曲：Soda纯白(2)、YK_Lin(2)、z1on@三界音乐(3,7)、一颗狼星(4)、林思毅(5,8)\n声乐：Zhevincia(1)、三无(2)\n乐器-吉他：Dani Susatyo(1)\n乐器-贝斯：Funnyleech(1)\n乐器-键盘：Gakusai Senpai(1)\n乐器-电吉他：YK_Lin(2)\n乐器-鼓：孟祥博(2)\n乐器-小提琴：王晨铭(2)\n乐器-大提琴：Evgeniy Nikolskiy(6)\n乐器-Cello：Evgeniy Nikolskiy(6)\n混音：圈太(2,5,8)、Sam D. Alvarez(3,7)、江刘博文(4)\n母带制作：圈太(2)、Sam D. Alvarez(3,7)\n厂牌：祖龙娱乐\n和声：一颗狼星(4)\ncustom-企划：方糖(2)、叙时(2)、潋蝶(2)\ncustom-和声编写：江吾(2,5,8)、一颗狼星(4)\n录音-和声录制：江吾(2)\ncustom-项目监制：方糖(2)、叙时(2)、潋蝶(2)\ncustom-歌曲监制：方糖(2)、TalanTara(2)、满仓(2)、一颗狼星(2)\ncustom-统筹：碎银子(2)\ncustom-手书：三笠·阿克曼(2)\n录音-鼓录音师：落灀(2)\n录音-鼓录音棚：《31 Studio》(2)\ncustom-乐团：The Great Brilliant Sound Orchestra(2)\n录音-弦乐录音师：阮泽霖(2)\n录音-弦乐录音棚：《2496 Top Music》(2)\ncustom-出品人：方糖(2)\ncustom-出品：龙族卡塞尔之门(2)、卡塞尔(5,8)\ncustom-发行：龙族卡塞尔之门(2)、QQ音乐·新鲜制造工作室(5,8)\n录音：丁筱荷(4)\n录音-录音棚：果果音乐(4)\ncustom-策划：潋蝶(4,5,8)、碎银子(4)、方糖(5,8)\ncustom-监制：潋蝶(4,5,8)、方糖(5,8)、一颗狼星(5,8)\ncustom-协力：江吾(5,8)、满仓(5,8)、李歪歪(5,8)\n录音-录制：江吾(5,8)\n录音-人声录音棚：Morerare工作室(5,8)"
   },
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-13T21:08:39.497Z"
+    "submittedAt": "2026-12-13T21:10:23.660Z"
   }
 }
