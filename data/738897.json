@@ -1,4 +1,5 @@
 {
+  "subjectId": 738897,
   "trackCredits": {
     "1.1": {
       "artist": [
@@ -114,7 +115,12 @@
               "ref": null,
               "text": "弥之助"
             },
-            " (AFRO PARKER)"
+            " (",
+            {
+              "ref": null,
+              "text": "AFRO PARKER"
+            },
+            ")"
           ]
         }
       ],
@@ -355,7 +361,12 @@
               "ref": null,
               "text": "弥之助"
             },
-            " (AFRO PARKER)"
+            " (",
+            {
+              "ref": null,
+              "text": "AFRO PARKER"
+            },
+            ")"
           ]
         }
       ],
@@ -612,21 +623,27 @@
     ],
     "label": [
       {
-        "type": "person",
-        "person": {
-          "ref": "p:35743",
-          "text": "PHENOMENON RECORD"
-        }
+        "parts": [
+          {
+            "ref": "p:84123",
+            "text": "PHENOMENON RECORD"
+          },
+          " (",
+          {
+            "ref": null,
+            "text": "KAMITSUBAKI STUDIO"
+          },
+          ")"
+        ]
       }
     ]
   },
   "rawPatches": {
     "editor": "艺术家：春猿火(1,2,4-6,8-12,14)、春猿火 feat. Rin音(13)\n作词：堀江晶太(1)、田中秀典(2)、春猿火(2)、弥之助 (AFRO PARKER)(4,10)、水槽(5)、AMAMOGU(6)、ケンモチヒデフミ(8)、OHTORA(9)、Avalanche(11)、KLOOZ(12)、Rin音(13)、ASOBOiSM(14)\n作曲：堀江晶太(1)、PABLO(2)、G4CH4(2)、Masayoshi Iimori(3,4)、Native Rapper(4)、水槽(5)、松田純一(6)、MILKEY(6)、Avalanche(7,11,12)、ケンモチヒデフミ(8)、OHTORA(9)、maeshima soshi(9)、Yuzuru Kusugo(10)、Rin音(13)、Taro Ishida(13)、S-kit(14)\n编曲：堀江晶太(1)、PABLO(2)、G4CH4(2)、Masayoshi Iimori(3,4)、Native Rapper(4)、水槽(5)、松田純一(6)、MILKEY(6)、《Mr. Adventure》(6)、Avalanche(7,11,12)、ケンモチヒデフミ(8)、OHTORA(9)、maeshima soshi(9)、Yuzuru Kusugo(10)、Rin音(13)、Taro Ishida(13)、S-kit(14)\n插图：issiki\n厂牌：PHENOMENON RECORD (KAMITSUBAKI STUDIO)\n客串：Rin音(13)"
   },
-  "subjectId": 738897,
   "_meta": {
     "submittedBy": "459115",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-13T12:49:15.189Z"
+    "submittedAt": "2026-12-13T12:49:35.366Z"
   }
 }
