@@ -1,0 +1,84 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "label": [
+      {
+        "parts": [
+          {
+            "ref": "p:63745",
+            "text": "Sony Music Labels"
+          },
+          " Inc."
+        ]
+      }
+    ],
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:15304",
+          "text": "TK"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "TK from 凛冽时雨"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:15304",
+          "text": "TK"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:15304",
+          "text": "TK"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:15304",
+          "text": "TK"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:15304",
+          "text": "TK"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "須原杏"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：TK\n艺术家：TK from 凛冽时雨、TK\n作词：TK\n作曲：TK\n编曲：TK、須原杏\n厂牌：《Sony Music Labels Inc.》 (Sony Music Labels)"
+  },
+  "subjectId": 738940,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T18:54:14.541Z"
+  }
+}
