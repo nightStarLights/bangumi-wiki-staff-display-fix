@@ -1,0 +1,57 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "林孟璇"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "张皓渊"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Grey"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11144",
+          "text": "大河内航太"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "奥斯卡"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：林孟璇\n作词：张皓渊、Grey\n作曲：大河内航太 (KOUTAPAI)\n编曲：奥斯卡"
+  },
+  "subjectId": 738948,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-13T19:56:52.561Z"
+  }
+}
