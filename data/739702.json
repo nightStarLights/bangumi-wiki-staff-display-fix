@@ -1,0 +1,41 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:55176",
+          "text": "Yu-dachi"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:55176",
+          "text": "Yu-dachi"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:55176",
+          "text": "Yu-dachi"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Yu-dachi\n作曲：Yu-dachi\n编曲：Yu-dachi"
+  },
+  "subjectId": 739702,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-16T14:36:05.131Z"
+  }
+}
