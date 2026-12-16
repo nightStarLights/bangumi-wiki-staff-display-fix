@@ -1,0 +1,41 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:8782",
+          "text": "Powerless"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:8782",
+          "text": "Powerless"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:8782",
+          "text": "Powerless"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Powerless\n作曲：Powerless\n编曲：Powerless"
+  },
+  "subjectId": 739699,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-16T14:30:29.254Z"
+  }
+}
