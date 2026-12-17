@@ -1,0 +1,95 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:71289",
+          "text": "廻花"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:71289",
+          "text": "廻花"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:71289",
+          "text": "廻花"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:71289",
+          "text": "廻花"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:68490",
+          "text": "笹川真生"
+        }
+      }
+    ],
+    "mixing": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Yuya Saito"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:74336",
+          "text": "Takeo Kira"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Sojang"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "PHENOMENON RECORD"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：廻花\n作词：廻花\n作曲：廻花\n编曲：笹川真生\n声乐：廻花\n混音：Yuya Saito\n母带制作：Takeo Kira (吉良武男)\n插图：Sojang\n厂牌：PHENOMENON RECORD"
+  },
+  "subjectId": 739886,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-17T14:04:27.861Z"
+  }
+}
