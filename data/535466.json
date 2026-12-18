@@ -1,0 +1,248 @@
+{
+  "subjectId": 535466,
+  "trackCredits": {
+    "1.2": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Mayakashi"
+          }
+        }
+      ],
+      "custom-vocal tuning": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Hanito Inudanuki"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.10": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ナースロボ＿タイプT"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Kasane Teto"
+          }
+        }
+      ]
+    },
+    "1.13": {
+      "instrument": [
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": null,
+            "text": "nakanum"
+          },
+          "inst": "guitar"
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:75899",
+          "text": "駒澤零"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "mixing": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:75899",
+          "text": "駒澤零"
+        }
+      }
+    ],
+    "design": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:75899",
+          "text": "駒澤零"
+        }
+      }
+    ],
+    "custom-photo": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "custom-collage": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "custom-vocal tuning": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:84015",
+          "text": "零進法"
+        }
+      }
+    ],
+    "custom-致谢": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "EPOCALC"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：零進法、駒澤零\n作曲：零進法\n编曲：零進法\n声乐：ナースロボ＿タイプT(2-7,9,10)、Mayakashi(3)、Kasane Teto(8)\n乐器-guitar：nakanum(13)\n混音：零進法\n母带制作：零進法\n插图：駒澤零\n设计：駒澤零\ncustom-photo：零進法\ncustom-collage：零進法\ncustom-vocal tuning：零進法、Hanito Inudanuki(3)\ncustom-致谢：EPOCALC"
+  },
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-18T19:41:44.633Z"
+  }
+}
