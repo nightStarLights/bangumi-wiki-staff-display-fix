@@ -1,0 +1,189 @@
+{
+  "subjectId": 739154,
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:97911",
+            "text": "真栗"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Vesper Sound"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "七闷儿"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "立崎"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        }
+      ],
+      "custom-主唱": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:97911",
+            "text": "真栗"
+          }
+        }
+      ],
+      "custom-电声乐队编曲": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "立崎"
+          }
+        }
+      ],
+      "custom-弦乐编曲": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        }
+      ],
+      "custom-和声伴唱设计": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "陈俊"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Vesper Sound"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "立崎"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "立崎"
+            },
+            " (电声乐队编曲)"
+          ]
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": "p:39932",
+              "text": "陈致逸"
+            },
+            " (弦乐编曲)"
+          ]
+        }
+      ],
+      "custom-和声伴唱设计": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "陈俊"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "新鲜制造"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：陈致逸(1,2)、真栗(1)、Vesper Sound(1,2)\n作词：七闷儿(1)\n作曲：陈致逸(1,2)\n编曲：立崎(1,2)、陈致逸(1,2)\n编曲-电声乐队编曲：立崎(2)\n编曲-弦乐编曲：陈致逸(2)\n厂牌：新鲜制造\ncustom-主唱：真栗(1)\ncustom-电声乐队编曲：立崎(1)\ncustom-弦乐编曲：陈致逸(1)\ncustom-和声伴唱设计：陈俊(1,2)"
+  },
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-18T19:07:12.461Z"
+  }
+}
