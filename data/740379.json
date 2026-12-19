@@ -1,0 +1,161 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:31965",
+            "text": "Maozon"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "parts": [
+            {
+              "ref": "p:81909",
+              "text": "Ishiro"
+            },
+            " & ",
+            {
+              "ref": "p:99619",
+              "text": "Dreamira"
+            }
+          ]
+        }
+      ]
+    },
+    "1.3": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7750",
+            "text": "DJ Noriken"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:10870",
+            "text": "Kenichi Chiba"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "SYNDROME"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44243",
+            "text": "Dominant Space"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ItoShin\nchlorid"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:47573",
+            "text": "crayvxn"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:77441",
+            "text": "Arch"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:7750",
+          "text": "DJ Noriken"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:76392",
+          "text": "Ryo Asakura"
+        }
+      }
+    ],
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:69506",
+          "text": "SoU"
+        }
+      }
+    ],
+    "design": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:69506",
+          "text": "SoU"
+        }
+      }
+    ],
+    "custom-企划": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Xeria"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：SoU\n艺术家：Maozon(1)、Ishiro & Dreamira(2)、DJ Noriken(3)、Kenichi Chiba(4)、SYNDROME(5)、Dominant Space(6)、ItoShin\nchlorid(7)、crayvxn(7)、Arch(8)\n母带制作：DJ Noriken\n插图：Ryo Asakura (朝倉涼)\n设计：SoU\ncustom-企划：Xeria"
+  },
+  "subjectId": 740379,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-19T12:14:12.400Z"
+  }
+}
