@@ -1,0 +1,245 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ],
+      "featured": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "声"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ],
+      "featured": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:64155",
+            "text": "水槽"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ],
+      "featured": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:40140",
+            "text": "棗いつき"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ]
+    },
+    "1.10": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:7049",
+            "text": "lapix"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "artist": [
+        {
+          "parts": [
+            {
+              "ref": "p:7049",
+              "text": "lapix"
+            },
+            " × ",
+            {
+              "ref": "p:68921",
+              "text": "RYOQUCHA"
+            }
+          ]
+        }
+      ],
+      "featured": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:86542",
+            "text": "奈良ひより"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "artist": [
+        {
+          "parts": [
+            {
+              "ref": "p:7049",
+              "text": "lapix"
+            },
+            " × ",
+            {
+              "ref": "p:47575",
+              "text": "Yuta Imai"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:34398",
+          "text": "MEGAREX"
+        }
+      }
+    ],
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:7049",
+          "text": "lapix"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:7049",
+          "text": "lapix"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:7049",
+          "text": "lapix"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Joosibi"
+        }
+      }
+    ],
+    "custom-XFD Movie": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "azma"
+        }
+      }
+    ],
+    "custom-Art Direction": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "ぽよし"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:49541",
+          "text": "Mameyudoufu"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：lapix (石谷桂亮)\n艺术家：lapix (石谷桂亮)(1,2,4,5,7-10)、《lapix (石谷桂亮)》 × RYOQUCHA(3)、《lapix (石谷桂亮)》 × Yuta Imai(6)\n作曲：lapix (石谷桂亮)\n编曲：lapix (石谷桂亮)\n母带制作：Mameyudoufu\n插图：Joosibi\n厂牌：MEGAREX\n客串：声(1)、水槽(2)、奈良ひより(3)、棗いつき(4)\ncustom-XFD Movie：azma\ncustom-Art Direction：ぽよし"
+  },
+  "subjectId": 740376,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-19T12:08:47.541Z"
+  }
+}
