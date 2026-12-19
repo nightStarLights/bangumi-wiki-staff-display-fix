@@ -22,7 +22,7 @@
             },
             " & ",
             {
-              "ref": "p:99619",
+              "ref": null,
               "text": "Dreamira"
             }
           ]
@@ -135,14 +135,23 @@
           "text": "Xeria"
         }
       }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:25671",
+          "text": "wavforme"
+        }
+      }
     ]
   },
   "rawPatches": {
-    "editor": "制作人：SoU\n艺术家：Maozon(1)、Ishiro & Dreamira(2)、DJ Noriken(3)、Kenichi Chiba(4)、SYNDROME(5)、Dominant Space(6)、ItoShin\nchlorid(7)、crayvxn(7)、Arch(8)\n母带制作：DJ Noriken\n插图：Ryo Asakura (朝倉涼)\n设计：SoU\ncustom-企划：Xeria"
+    "editor": "制作人：SoU\n艺术家：Maozon(1)、Ishiro & Dreamira(2)、DJ Noriken(3)、Kenichi Chiba(4)、SYNDROME(5)、Dominant Space(6)、ItoShin\nchlorid(7)、crayvxn(7)、Arch(8)\n母带制作：DJ Noriken\n插图：Ryo Asakura (朝倉涼)\n设计：SoU\ncustom-企划：Xeria\n厂牌：wavforme"
   },
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-19T12:14:53.296Z"
+    "submittedAt": "2026-12-19T12:15:06.983Z"
   }
 }
