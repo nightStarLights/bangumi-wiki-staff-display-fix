@@ -1,4 +1,5 @@
 {
+  "subjectId": 740379,
   "trackCredits": {
     "1.1": {
       "artist": [
@@ -71,38 +72,27 @@
           }
         }
       ]
-    },
-    "1.7": {
-      "artist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "ItoShin\nchlorid"
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:47573",
-            "text": "crayvxn"
-          }
-        }
-      ]
-    },
-    "1.8": {
-      "artist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:77441",
-            "text": "Arch"
-          }
-        }
-      ]
     }
   },
   "epinfo": {
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:69506",
+          "text": "SoU"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "ItoShin"
+        }
+      }
+    ],
     "mastering": [
       {
         "type": "person",
@@ -114,20 +104,18 @@
     ],
     "illustrator": [
       {
-        "type": "person",
-        "person": {
-          "ref": "p:76392",
-          "text": "Ryo Asakura"
-        }
-      }
-    ],
-    "producer": [
-      {
-        "type": "person",
-        "person": {
-          "ref": "p:69506",
-          "text": "SoU"
-        }
+        "parts": [
+          {
+            "ref": null,
+            "text": "Ryo Asakura"
+          },
+          " (",
+          {
+            "ref": "p:76392",
+            "text": "朝倉涼"
+          },
+          ")"
+        ]
       }
     ],
     "design": [
@@ -152,10 +140,9 @@
   "rawPatches": {
     "editor": "制作人：SoU\n艺术家：Maozon(1)、Ishiro & Dreamira(2)、DJ Noriken(3)、Kenichi Chiba(4)、SYNDROME(5)、Dominant Space(6)、ItoShin\nchlorid(7)、crayvxn(7)、Arch(8)\n母带制作：DJ Noriken\n插图：Ryo Asakura (朝倉涼)\n设计：SoU\ncustom-企划：Xeria"
   },
-  "subjectId": 740379,
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-19T12:14:12.400Z"
+    "submittedAt": "2026-12-19T12:14:53.296Z"
   }
 }
