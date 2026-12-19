@@ -1,6 +1,16 @@
 {
+  "subjectId": 740369,
   "trackCredits": {
-    "1.1": {
+    "1.2": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67599",
+            "text": "sioborn"
+          }
+        }
+      ],
       "composer": [
         {
           "type": "person",
@@ -20,7 +30,155 @@
         }
       ]
     },
-    "1.2": {
+    "1.3": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:65710",
+            "text": "あ子"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:65710",
+            "text": "あ子"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:65710",
+            "text": "あ子"
+          }
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:25843",
+            "text": "Drop"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6210",
+            "text": "葉月ゆら"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:16380",
+            "text": "松岡美弥子"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:16380",
+            "text": "松岡美弥子"
+          }
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:25843",
+            "text": "Drop"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6210",
+            "text": "葉月ゆら"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:36097",
+            "text": "オッカ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:36097",
+            "text": "オッカ"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6210",
+            "text": "葉月ゆら"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "parts": [
+            {
+              "ref": "p:8726",
+              "text": "塚越雄一朗"
+            },
+            " (",
+            {
+              "ref": null,
+              "text": "NanosizeMir"
+            },
+            ")"
+          ]
+        }
+      ],
+      "arranger": [
+        {
+          "parts": [
+            {
+              "ref": "p:8726",
+              "text": "塚越雄一朗"
+            },
+            " (",
+            {
+              "ref": null,
+              "text": "NanosizeMir"
+            },
+            ")"
+          ]
+        }
+      ]
+    },
+    "1.1": {
       "composer": [
         {
           "type": "person",
@@ -36,15 +194,6 @@
           "person": {
             "ref": "p:67549",
             "text": "やっすん"
-          }
-        }
-      ],
-      "lyricist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:67599",
-            "text": "sioborn"
           }
         }
       ]
@@ -68,147 +217,27 @@
           }
         }
       ]
-    },
-    "1.3": {
-      "composer": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:65710",
-            "text": "あ子"
-          }
-        }
-      ],
-      "arranger": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:65710",
-            "text": "あ子"
-          }
-        }
-      ],
-      "lyricist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:65710",
-            "text": "あ子"
-          }
-        }
-      ],
-      "mixing": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:25843",
-            "text": "Drop"
-          }
-        }
-      ]
-    },
-    "1.4": {
-      "composer": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:16380",
-            "text": "松岡美弥子"
-          }
-        }
-      ],
-      "arranger": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:16380",
-            "text": "松岡美弥子"
-          }
-        }
-      ],
-      "lyricist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:6210",
-            "text": "葉月ゆら"
-          }
-        }
-      ],
-      "mixing": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:25843",
-            "text": "Drop"
-          }
-        }
-      ]
-    },
-    "1.5": {
-      "composer": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:36097",
-            "text": "オッカ"
-          }
-        }
-      ],
-      "arranger": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:36097",
-            "text": "オッカ"
-          }
-        }
-      ],
-      "lyricist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:6210",
-            "text": "葉月ゆら"
-          }
-        }
-      ]
-    },
-    "1.6": {
-      "composer": [
-        {
-          "parts": [
-            {
-              "ref": "p:8726",
-              "text": "塚越雄一朗"
-            },
-            " (NanosizeMir)"
-          ]
-        }
-      ],
-      "arranger": [
-        {
-          "parts": [
-            {
-              "ref": "p:8726",
-              "text": "塚越雄一朗"
-            },
-            " (NanosizeMir)"
-          ]
-        }
-      ],
-      "lyricist": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:6210",
-            "text": "葉月ゆら"
-          }
-        }
-      ]
     }
   },
   "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:6210",
+          "text": "葉月ゆら"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "スタジオグレース"
+        }
+      }
+    ],
     "illustrator": [
       {
         "type": "person",
@@ -218,23 +247,33 @@
         }
       }
     ],
-    "artist": [
+    "design": [
+      {
+        "parts": [
+          {
+            "ref": "p:67715",
+            "text": "月棘苑子"
+          },
+          " (Cover Design)"
+        ]
+      }
+    ],
+    "custom-Novel": [
       {
         "type": "person",
         "person": {
-          "ref": "p:6210",
-          "text": "葉月ゆら"
+          "ref": "p:67715",
+          "text": "月棘苑子"
         }
       }
     ]
   },
   "rawPatches": {
-    "editor": "艺术家：葉月ゆら\n作词：sioborn(2)、あ子(3)、葉月ゆら(4-6)\n作曲：やっすん(1,2,7)、あ子(3)、松岡美弥子(4)、オッカ(5)、塚越雄一朗 (NanosizeMir)(6)\n编曲：やっすん(1,2,7)、あ子(3)、松岡美弥子(4)、オッカ(5)、塚越雄一朗 (NanosizeMir)(6)\n混音：Drop(3,4)\n插图：おにねこ"
+    "editor": "艺术家：葉月ゆら\n作词：sioborn(2)、あ子(3)、葉月ゆら(4-6)\n作曲：やっすん(1,2,7)、あ子(3)、松岡美弥子(4)、オッカ(5)、塚越雄一朗 (NanosizeMir)(6)\n编曲：やっすん(1,2,7)、あ子(3)、松岡美弥子(4)、オッカ(5)、塚越雄一朗 (NanosizeMir)(6)\n混音：Drop(3,4)\n母带制作：スタジオグレース\n插图：おにねこ\n设计-Cover Design：月棘苑子\ncustom-Novel：月棘苑子"
   },
-  "subjectId": 740369,
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-19T11:58:36.440Z"
+    "submittedAt": "2026-12-19T11:59:40.895Z"
   }
 }
