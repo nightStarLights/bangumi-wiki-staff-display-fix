@@ -1,0 +1,659 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:35068",
+            "text": "かそかそ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:35068",
+            "text": "かそかそ"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:57184",
+            "text": "成海七海"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "parts": [
+            {
+              "ref": "p:9697",
+              "text": "宮田'レフティ'リョウ"
+            },
+            "(REVEL MUSIC)"
+          ]
+        }
+      ],
+      "composer": [
+        {
+          "parts": [
+            {
+              "ref": "p:9697",
+              "text": "宮田'レフティ'リョウ"
+            },
+            "(REVEL MUSIC)"
+          ]
+        }
+      ],
+      "arranger": [
+        {
+          "parts": [
+            {
+              "ref": "p:9697",
+              "text": "宮田'レフティ'リョウ"
+            },
+            "(REVEL MUSIC)"
+          ]
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:57184",
+            "text": "成海七海"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:16251",
+            "text": "草野華余子"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:16251",
+            "text": "草野華余子"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:9355",
+            "text": "やしきん"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:82317",
+            "text": "MegRi"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62401",
+            "text": "如月結愛"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62401",
+            "text": "如月結愛"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:59064",
+            "text": "a20"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:40140",
+            "text": "棗いつき"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:35068",
+            "text": "かそかそ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:35068",
+            "text": "かそかそ"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39275",
+            "text": "葛坊煽"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55891",
+            "text": "夏山よつぎ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55891",
+            "text": "夏山よつぎ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55891",
+            "text": "夏山よつぎ"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "にわ."
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:47570",
+            "text": "Feryquitous"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:10872",
+            "text": "satella"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:10872",
+            "text": "satella"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:47570",
+            "text": "Feryquitous"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:90281",
+            "text": "Rs"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:65116",
+            "text": "螺子アリサ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:37694",
+            "text": "夢見クジラ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:37694",
+            "text": "夢見クジラ"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67882",
+            "text": "猫山桜梨"
+          }
+        }
+      ]
+    },
+    "1.12": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67847",
+            "text": "RD-Sounds"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67847",
+            "text": "RD-Sounds"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67847",
+            "text": "RD-Sounds"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Masako Wada"
+          }
+        }
+      ]
+    },
+    "1.13": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:62396",
+            "text": "La prière"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:33350",
+            "text": "藍月なくる"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:25689",
+            "text": "立秋"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:25689",
+            "text": "立秋"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:40140",
+            "text": "棗いつき"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "沙月"
+          }
+        }
+      ]
+    },
+    "1.10": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:33350",
+            "text": "藍月なくる"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ヨ剤"
+          }
+        }
+      ]
+    },
+    "1.11": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6248",
+            "text": "nayuta"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:43190",
+            "text": "櫻澤ヒカル"
+          }
+        }
+      ],
+      "illustrator": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "DaLq"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "illustrator": [
+      {
+        "parts": [
+          {
+            "ref": "p:57184",
+            "text": "成海七海"
+          },
+          " (jacket Illustrator)"
+        ]
+      }
+    ],
+    "design": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:78050",
+          "text": "菅原ヒロト"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:66225",
+          "text": "神尾けい"
+        }
+      }
+    ],
+    "custom-XFD Movie": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": ";3ZUTAMA"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：La prière(1-8,12,13)、棗いつき(9)、藍月なくる(10)、nayuta(11)\n作词：La prière(1)、宮田'レフティ'リョウ(REVEL MUSIC)(2)、草野華余子(3)、MegRi (星乃めぐり)(4)、棗いつき(5)、夏山よつぎ(6)、Feryquitous(7)、螺子アリサ(8)、櫻澤ヒカル(9-11)、RD-Sounds(12)、藍月なくる(13)\n作曲：かそかそ(1,5)、宮田'レフティ'リョウ(REVEL MUSIC)(2)、草野華余子(3)、如月結愛(4)、夏山よつぎ(6)、satella(7)、夢見クジラ(8)、櫻澤ヒカル(9-11)、RD-Sounds(12)、立秋(13)\n编曲：かそかそ(1,5)、宮田'レフティ'リョウ(REVEL MUSIC)(2)、やしきん(3)、如月結愛(4)、夏山よつぎ(6)、satella(7)、Feryquitous(7)、夢見クジラ(8)、櫻澤ヒカル(9-11)、RD-Sounds(12)、立秋(13)\n母带制作：神尾けい\n插图：成海七海(1,2)、a20 (あつまる)(4)、葛坊煽(5)、にわ.(6)、Rs(7)、猫山桜梨(8)、沙月(9)、ヨ剤(10)、DaLq(11)、Masako Wada(12)\n插图-jacket Illustrator：成海七海\n设计：菅原ヒロト\ncustom-XFD Movie：;3ZUTAMA"
+  },
+  "subjectId": 740331,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-19T10:52:30.155Z"
+  }
+}
