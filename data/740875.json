@@ -1,0 +1,59 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11184",
+          "text": "FALCH1ON"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11184",
+          "text": "FALCH1ON"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11184",
+          "text": "FALCH1ON"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11184",
+          "text": "FALCH1ON"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "UFS Records"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：FALCH1ON\n作曲：FALCH1ON\n编曲：FALCH1ON\n插图：FALCH1ON\n厂牌：UFS Records"
+  },
+  "subjectId": 740875,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-21T18:11:12.867Z"
+  }
+}
