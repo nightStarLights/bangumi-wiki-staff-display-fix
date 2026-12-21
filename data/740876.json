@@ -1,0 +1,32 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:80608",
+          "text": "Gemeinschaft of Hardcore"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:100345",
+          "text": "LillyRazy"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：LillyRazy\n厂牌：Gemeinschaft of Hardcore"
+  },
+  "subjectId": 740876,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-21T18:14:05.784Z"
+  }
+}
