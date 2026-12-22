@@ -6,12 +6,12 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:16035",
+            "ref": null,
             "text": "pocotan"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -26,16 +26,16 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:42185",
+            "ref": null,
             "text": "Ark-Z"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
-            "ref": "p:65537",
+            "ref": null,
             "text": "乃々花りあら"
           }
         }
@@ -46,12 +46,12 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7161",
+            "ref": null,
             "text": "Thanatos"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -66,12 +66,12 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7161",
+            "ref": null,
             "text": "Thanatos"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -86,12 +86,12 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:69084",
+            "ref": null,
             "text": "Utena"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -106,19 +106,24 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:69084",
+            "ref": null,
             "text": "Utena"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "parts": [
             {
-              "ref": "p:6757",
+              "ref": null,
               "text": "水谷瑠奈"
             },
-            "(NanosizeMir)"
+            " (",
+            {
+              "ref": null,
+              "text": "NanosizeMir"
+            },
+            ")"
           ]
         }
       ]
@@ -128,16 +133,16 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:24730",
+            "ref": null,
             "text": "LU-I"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
-            "ref": "p:8018",
+            "ref": null,
             "text": "北沢綾香"
           }
         }
@@ -148,21 +153,12 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:24730",
+            "ref": null,
             "text": "LU-I"
           }
         }
       ],
-      "声乐": [
-        {
-          "parts": [
-            {
-              "ref": "p:6757",
-              "text": "水谷瑠奈"
-            },
-            "(NanosizeMir)"
-          ]
-        },
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -176,20 +172,34 @@
             "ref": null,
             "text": "Alcedo"
           }
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "水谷瑠奈"
+            },
+            " (",
+            {
+              "ref": null,
+              "text": "NanosizeMir"
+            },
+            ")"
+          ]
         }
       ]
     },
-    "1.12": {
+    "1.11": {
       "arranger": [
         {
           "type": "person",
           "person": {
-            "ref": "p:24730",
+            "ref": null,
             "text": "LU-I"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -211,64 +221,12 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:42184",
-            "text": "Alicemetix"
+            "ref": null,
+            "text": "nmk"
           }
         }
       ],
-      "声乐": [
-        {
-          "parts": [
-            {
-              "ref": "p:6757",
-              "text": "水谷瑠奈"
-            },
-            "(NanosizeMir)"
-          ]
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "kanadoll"
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "Alcedo"
-          }
-        }
-      ]
-    },
-    "1.13": {
-      "arranger": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:42184",
-            "text": "Alicemetix"
-          }
-        }
-      ],
-      "声乐": [
-        {
-          "parts": [
-            {
-              "ref": "p:6757",
-              "text": "水谷瑠奈"
-            },
-            "(NanosizeMir)"
-          ]
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "kanadoll"
-          }
-        },
+      "vocal": [
         {
           "type": "person",
           "person": {
@@ -283,38 +241,59 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:35903",
-            "text": "nmk"
-          }
-        }
-      ],
-      "声乐": [
-        {
-          "type": "person",
-          "person": {
             "ref": null,
-            "text": "Alcedo"
-          }
-        }
-      ]
-    },
-    "1.11": {
-      "arranger": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:48530",
             "text": "Epsilon"
           }
         }
       ],
-      "声乐": [
+      "vocal": [
         {
           "type": "person",
           "person": {
             "ref": null,
             "text": "kanadoll"
           }
+        }
+      ]
+    },
+    "1.12": {
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Alicemetix"
+          }
+        }
+      ],
+      "vocal": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "kanadoll"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Alcedo"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "水谷瑠奈"
+            },
+            " (",
+            {
+              "ref": null,
+              "text": "NanosizeMir"
+            },
+            ")"
+          ]
         }
       ]
     }
@@ -324,7 +303,7 @@
       {
         "type": "person",
         "person": {
-          "ref": "p:16035",
+          "ref": null,
           "text": "pocotan"
         }
       },
@@ -336,20 +315,11 @@
         }
       }
     ],
-    "instrument": [
-      {
-        "type": "person",
-        "person": {
-          "ref": null,
-          "text": "Guitar: カツミ ヨウ"
-        }
-      }
-    ],
     "mastering": [
       {
         "type": "person",
         "person": {
-          "ref": "p:16035",
+          "ref": null,
           "text": "pocotan"
         }
       }
@@ -358,32 +328,29 @@
       {
         "type": "person",
         "person": {
-          "ref": "p:41243",
+          "ref": null,
           "text": "Login Records"
         }
       },
       {
-        "type": "person",
-        "person": {
-          "ref": null,
-          "text": "Login Records x Project Azure"
-        }
-      }
-    ],
-    "chorus": [
-      {
-        "type": "person",
-        "person": {
-          "ref": "p:62538",
-          "text": "愛未莉叶"
-        }
+        "parts": [
+          {
+            "ref": null,
+            "text": "Login Records"
+          },
+          " x ",
+          {
+            "ref": null,
+            "text": "Project Azure"
+          }
+        ]
       }
     ],
     "design": [
       {
         "type": "person",
         "person": {
-          "ref": "p:65776",
+          "ref": null,
           "text": "kokodoko"
         }
       }
@@ -399,11 +366,11 @@
     ]
   },
   "rawPatches": {
-    "editor": "制作人：pocotan、S.Yunoha\n编曲：pocotan(1)、Ark-Z(2)、Thanatos(3,6)、Utena(4,5)、LU-I(7,8,12)、Alicemetix(9,13)、nmk(10)、Epsilon(11)\n声乐：kanadoll(1,8,9,11-13)、乃々花りあら(2)、Alcedo(3,4,6,8-10,12,13)、水谷瑠奈(NanosizeMir)(5,8,9,13)、北沢綾香(7)\n乐器：《Guitar: カツミ ヨウ》\n母带制作：pocotan\n厂牌：Login Records、Login Records x Project Azure\n和声：愛未莉叶\n设计：kokodoko\n录音：《Alcedo part: recording area FUNNEL KAZZ / kanadoll part: Sound Studio MIU》"
+    "editor": "制作人：pocotan、S.Yunoha\n编曲：pocotan(1)、Ark-Z(2)、Thanatos(3,6)、Utena(4,5)、LU-I(7,8,11)、nmk(9)、Epsilon(10)、Alicemetix(12)\n声乐：kanadoll(1,8,10-12)、乃々花りあら(2)、Alcedo(3,4,6,8,9,11,12)、水谷瑠奈(NanosizeMir)(5,8,12)、北沢綾香(7)\n乐器：《Guitar: カツミ ヨウ》\n母带制作：pocotan\n厂牌：Login Records、Login Records x Project Azure\n和声：愛未莉叶\n设计：kokodoko\n录音：《Alcedo part: recording area FUNNEL KAZZ / kanadoll part: Sound Studio MIU》"
   },
   "_meta": {
     "submittedBy": "459115",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-22T14:16:55.654Z"
+    "submittedAt": "2026-12-22T14:17:58.468Z"
   }
 }
