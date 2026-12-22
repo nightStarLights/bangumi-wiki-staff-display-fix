@@ -1,70 +1,5 @@
 {
   "trackCredits": {
-    "1.45": {
-      "custom-监制": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:67734",
-            "text": "jixwang"
-          }
-        }
-      ],
-      "composer": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:103957",
-            "text": "YUE.STEVEN"
-          }
-        }
-      ],
-      "arranger": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:103957",
-            "text": "YUE.STEVEN"
-          }
-        }
-      ],
-      "mixing": [
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:103957",
-            "text": "YUE.STEVEN"
-          }
-        }
-      ],
-      "mastering": [
-        {
-          "parts": [
-            {
-              "ref": "p:96622",
-              "text": "EXCILLEX"
-            },
-            " (母带工程师)"
-          ]
-        }
-      ],
-      "custom-音乐统筹": [
-        {
-          "type": "person",
-          "person": {
-            "ref": null,
-            "text": "猫虚Sonn"
-          }
-        },
-        {
-          "type": "person",
-          "person": {
-            "ref": "p:7636",
-            "text": "Kei"
-          }
-        }
-      ]
-    },
     "1.1": {
       "composer": [
         {
@@ -115,7 +50,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -196,7 +131,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -233,7 +168,7 @@
         {
           "type": "instrument_credit",
           "person": {
-            "ref": null,
+            "ref": "p:94176",
             "text": "苍小天"
           },
           "inst": "Acoustic Guitar"
@@ -284,7 +219,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -293,7 +228,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -331,7 +266,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -387,7 +322,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -415,7 +350,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -424,7 +359,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -462,7 +397,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -539,7 +474,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -567,7 +502,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -576,7 +511,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -614,7 +549,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -670,7 +605,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -738,7 +673,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -799,7 +734,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -829,14 +764,14 @@
           "type": "instrument_credit",
           "person": {
             "ref": null,
-            "text": "田 光栄"
+            "text": "田中光栄"
           },
           "inst": "Harmonica"
         },
         {
           "type": "instrument_credit",
           "person": {
-            "ref": null,
+            "ref": "p:94176",
             "text": "苍小天"
           },
           "inst": "Acoustic Guitar"
@@ -887,7 +822,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -896,7 +831,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -934,7 +869,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1036,7 +971,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1209,7 +1144,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -1218,7 +1153,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -1274,7 +1209,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1337,7 +1272,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1426,7 +1361,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -1435,7 +1370,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -1529,7 +1464,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1557,7 +1492,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -1566,7 +1501,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -1595,7 +1530,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1660,7 +1595,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1696,7 +1631,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -1705,7 +1640,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -1743,7 +1678,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1806,7 +1741,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -1895,7 +1830,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -1904,7 +1839,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -1949,7 +1884,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2024,7 +1959,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2197,7 +2132,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -2206,7 +2141,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -2253,7 +2188,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2316,7 +2251,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2405,7 +2340,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -2414,7 +2349,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -2459,7 +2394,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2522,7 +2457,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2551,7 +2486,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -2662,7 +2597,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2698,7 +2633,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -2707,7 +2642,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -2745,7 +2680,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2801,7 +2736,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2857,7 +2792,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2913,7 +2848,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2976,7 +2911,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -2994,7 +2929,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -3105,7 +3040,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3123,7 +3058,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -3243,7 +3178,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3271,7 +3206,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -3280,7 +3215,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -3374,7 +3309,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3430,7 +3365,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3486,8 +3421,73 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
+          }
+        }
+      ]
+    },
+    "1.45": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:103957",
+            "text": "YUE.STEVEN"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:103957",
+            "text": "YUE.STEVEN"
+          }
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:103957",
+            "text": "YUE.STEVEN"
+          }
+        }
+      ],
+      "mastering": [
+        {
+          "parts": [
+            {
+              "ref": "p:96622",
+              "text": "EXCILLEX"
+            },
+            " (母带工程师)"
+          ]
+        }
+      ],
+      "custom-音乐统筹": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "猫虚Sonn"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Kei"
+          }
+        }
+      ],
+      "custom-监制": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:67734",
+            "text": "jixwang"
           }
         }
       ]
@@ -3542,7 +3542,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3605,7 +3605,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3661,7 +3661,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3717,7 +3717,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3773,7 +3773,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3829,7 +3829,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         },
@@ -3892,7 +3892,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -3948,7 +3948,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4025,7 +4025,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4081,7 +4081,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4147,7 +4147,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4165,7 +4165,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -4277,7 +4277,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4295,7 +4295,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -4415,7 +4415,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4501,7 +4501,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -4621,7 +4621,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4698,7 +4698,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4725,7 +4725,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -4854,7 +4854,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4928,7 +4928,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -4995,7 +4995,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5051,7 +5051,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5107,7 +5107,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5163,7 +5163,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5191,7 +5191,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20071",
               "text": "SOUND INN STUDIOS INC."
             },
             " (录音棚)"
@@ -5200,7 +5200,7 @@
         {
           "parts": [
             {
-              "ref": null,
+              "ref": "p:20541",
               "text": "Shangri-la inc."
             },
             " (录音棚)"
@@ -5238,7 +5238,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5294,7 +5294,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5350,7 +5350,7 @@
         {
           "type": "person",
           "person": {
-            "ref": "p:7636",
+            "ref": null,
             "text": "Kei"
           }
         }
@@ -5365,6 +5365,17 @@
           "ref": "p:67734",
           "text": "jixwang"
         }
+      }
+    ],
+    "producer": [
+      {
+        "parts": [
+          {
+            "ref": "p:67734",
+            "text": "jixwang"
+          },
+          " (监制)"
+        ]
       }
     ],
     "custom-出品": [
@@ -5387,12 +5398,12 @@
     ]
   },
   "rawPatches": {
-    "editor": "艺术家：鸣潮先约电台\n作词：Xulai(2,4,41,48,50)、林昱(3,49)\n作曲：JINGYAN(1,3,30,32,36,38,49)、jixwang (王谢波)(2,4,10,21,32,41,48,50)、劣白Leo(5,9,15,16,20,31,35,42)、YUE.STEVEN(6,43-45)、愤怒的糖Enoch Ren(7)、Koimoon(8)、lzq(8,34)、Salty Salt(11,37,47)、Fonze(12,39,40)、何四百(13)、Kausz(14,17,18,22,28,29)、泽猫Zz(19)、TLK天翔(23,46)、baitian(24)、auburn(25,26,33)、马鑫驰(27)、张无喧NonloudZ(40)\n编曲：JINGYAN(1,3,30,32,36,38,49)、早餐 @A8records(2,48)、jixwang (王谢波)(2,4,10,21,32,41,48,50)、劣白Leo(5,9,15,16,20,31,35,42)、YUE.STEVEN(6,43-45)、愤怒的糖Enoch Ren(7)、Koimoon(8)、Salty Salt(11,37,47)、Fonze(12,39,40)、何四百(13)、Kausz(14,17,18,22,28,29)、泽猫Zz(19)、TLK天翔(23,46)、baitian(24)、auburn(25,26,33)、马鑫驰(27)、lzq(34)、张无喧NonloudZ(40)\n编曲-和声编排：jixwang (王谢波)(2)\n编曲-弦乐编写：jixwang (王谢波)(2)、lzq(3,49)\n编曲-钢琴编写：lzq(3)\n声乐-演唱：mpi(2,48)、waka(3,49)、Sophia Gripari(4,41,50)、Matt Elliott(4,41,50)、Ream雨舒(5,23)\n乐器-Guitar：早餐 @A8records(2,48)、愤怒的糖Enoch Ren(4,21,41,50)、何四百(13)、泽猫Zz(19)\n乐器-Drums：薛铭(2,48)、中村诚(4,41,50)、裕木レオン(19)\n乐器-Bass：摩卡(2,48)、Okamu(4,41,50)\n乐器-Harmonica：田中光栄(2-4,9,10,21,26,30,32,41,42,48,50)、《田 光栄》(49)\n乐器-Acoustic Guitar：苍小天(3,49)\n乐器-1st Violin：真部裕(3,49)\n乐器-2nd Violin：執行恒宏(3,49)\n乐器-Viola：金孝珍(3,49)\n乐器-Cello：奥泉貴圭(3,29,35,49)\n乐器-Strings：真部裕ストリングス(4,5,9,14,17,22,29,31,35,41,50)\n乐器-Trumpet：Brian Fincher(14)\n乐器-Piano：lzq(17,22)\n乐器-Saxphone：Bogdan Kravchuk(17,18,22)\n乐器-Electric Guitar：张熙煜 (Mask Zombie Man)(28,29,36)\n乐器-Violin：真部裕(35)\n混音：JINGYAN(1,30,32,36,38)、早餐 @A8records(2,48)、Haoduoyun(2,48)、张步若(3,49)、立石佑太(3-5,9,31,35,41,49,50)、Aizawa Mitsunori(4,41,50)、劣白Leo(5,9,15,16,20,31,35,42)、YUE.STEVEN(6,43-45)、愤怒的糖Enoch Ren(7)、Koimoon(8)、jixwang (王谢波)(10,21,32)、Salty Salt(11,37,47)、Fonze(12,39,40)、何四百(13)、Kausz(14,17,18,22,28,29)、泽猫Zz(19)、TLK天翔(23,46)、baitian(24)、auburn(25,26,33)、马鑫驰(27)、lzq(34)、张无喧NonloudZ(40)\n母带制作：张步若(49)\n母带制作-母带工程师：EXCILLEX (Excillex)(1,5-47)、早餐 @A8records(2,48)、张步若(3)、Aizawa Mitsunori(4,50)\n合唱：《Budapest Art Choir》(2,29,48)\n合唱-无音区少年团：jixwang (王谢波)(2,48)、baitian(2,48)、Minase(2,48)、Koimoon(2,48)、TLK天翔(2,48)、Ream雨舒(2,48)、JINGYAN(2,48)、猫虚Sonn(2,48)、jkinss(2,48)、劣白Leo(2,48)\ncustom-音乐总监：jixwang (王谢波)\ncustom-监制：jixwang (王谢波)(45)\ncustom-出品：鸣潮先约电台\ncustom-音乐统筹：猫虚Sonn(1-50)、Kei (KEiNA)(1-21,23-50)、Ream雨舒(47)\ncustom-指挥：宮野幸子(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)\n录音-录音棚：SOUND INN STUDIOS INC.(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)、Shangri-la inc.(2-4,9,10,21,26,30,32,41,42,48-50)、无音区杜比全景声棚(2)\n录音-录音师：立石佑太(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)、込山拓哉(2,48)\n录音-录音承办人：里見勉(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)\n录音-录音监督：猫虚Sonn(2-5,9,17,21,22,26,29-32,35,41,42,48-50)\ncustom-谱务：Kei (KEiNA)(2,3,9,10,21,26,30,32,41,48-50)、唐书经(4,22,41,50)、劣白Leo(5,31,35,42)、Sakuma遙(14)、任秋实(17)、Kausz(18,28,29)、吴子湛(29)\ncustom-录音监督：猫虚Sonn(10,14)"
+    "editor": "制作人-监制：jixwang (王谢波)\n艺术家：鸣潮先约电台\n作词：Xulai(2,4,41,48,50)、林昱(3,49)\n作曲：JINGYAN(1,3,30,32,36,38,49)、jixwang (王谢波)(2,4,10,21,32,41,48,50)、劣白Leo(5,9,15,16,20,31,35,42)、YUE.STEVEN(6,43-45)、愤怒的糖Enoch Ren(7)、Koimoon(8)、lzq(8,34)、Salty Salt(11,37,47)、Fonze(12,39,40)、何四百(13)、Kausz(14,17,18,22,28,29)、泽猫Zz(19)、TLK天翔(23,46)、baitian(24)、auburn(25,26,33)、马鑫驰(27)、张无喧NonloudZ(40)\n编曲：JINGYAN(1,3,30,32,36,38,49)、早餐 @A8records(2,48)、jixwang (王谢波)(2,4,10,21,32,41,48,50)、劣白Leo(5,9,15,16,20,31,35,42)、YUE.STEVEN(6,43-45)、愤怒的糖Enoch Ren(7)、Koimoon(8)、Salty Salt(11,37,47)、Fonze(12,39,40)、何四百(13)、Kausz(14,17,18,22,28,29)、泽猫Zz(19)、TLK天翔(23,46)、baitian(24)、auburn(25,26,33)、马鑫驰(27)、lzq(34)、张无喧NonloudZ(40)\n编曲-和声编排：jixwang (王谢波)(2)\n编曲-弦乐编写：jixwang (王谢波)(2)、lzq(3,49)\n编曲-钢琴编写：lzq(3)\n声乐-演唱：mpi(2,48)、waka(3,49)、Sophia Gripari(4,41,50)、Matt Elliott(4,41,50)、Ream雨舒(5,23)\n乐器-Guitar：早餐 @A8records(2,48)、愤怒的糖Enoch Ren(4,21,41,50)、何四百(13)、泽猫Zz(19)\n乐器-Drums：薛铭(2,48)、中村诚(4,41,50)、裕木レオン(19)\n乐器-Bass：摩卡(2,48)、Okamu(4,41,50)\n乐器-Harmonica：田中光栄(2-4,9,10,21,26,30,32,41,42,48-50)\n乐器-Acoustic Guitar：苍小天(3,49)\n乐器-1st Violin：真部裕(3,49)\n乐器-2nd Violin：執行恒宏(3,49)\n乐器-Viola：金孝珍(3,49)\n乐器-Cello：奥泉貴圭(3,29,35,49)\n乐器-Strings：真部裕ストリングス(4,5,9,14,17,22,29,31,35,41,50)\n乐器-Trumpet：Brian Fincher(14)\n乐器-Piano：lzq(17,22)\n乐器-Saxphone：Bogdan Kravchuk(17,18,22)\n乐器-Electric Guitar：张熙煜 (Mask Zombie Man)(28,29,36)\n乐器-Violin：真部裕(35)\n混音：JINGYAN(1,30,32,36,38)、早餐 @A8records(2,48)、Haoduoyun(2,48)、张步若(3,49)、立石佑太(3-5,9,31,35,41,49,50)、Aizawa Mitsunori(4,41,50)、劣白Leo(5,9,15,16,20,31,35,42)、YUE.STEVEN(6,43-45)、愤怒的糖Enoch Ren(7)、Koimoon(8)、jixwang (王谢波)(10,21,32)、Salty Salt(11,37,47)、Fonze(12,39,40)、何四百(13)、Kausz(14,17,18,22,28,29)、泽猫Zz(19)、TLK天翔(23,46)、baitian(24)、auburn(25,26,33)、马鑫驰(27)、lzq(34)、张无喧NonloudZ(40)\n母带制作：张步若(49)\n母带制作-母带工程师：EXCILLEX (Excillex)(1,5-47)、早餐 @A8records(2,48)、张步若(3)、Aizawa Mitsunori(4,50)\n合唱：《Budapest Art Choir》(2,29,48)\n合唱-无音区少年团：jixwang (王谢波)(2,48)、baitian(2,48)、Minase(2,48)、Koimoon(2,48)、TLK天翔(2,48)、Ream雨舒(2,48)、JINGYAN(2,48)、猫虚Sonn(2,48)、jkinss(2,48)、劣白Leo(2,48)\ncustom-音乐总监：jixwang (王谢波)\ncustom-出品：鸣潮先约电台\ncustom-音乐统筹：猫虚Sonn(1-50)、Kei(1-21,23-50)、Ream雨舒(47)\ncustom-指挥：宮野幸子(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)\n录音-录音棚：SOUND INN STUDIOS INC. (サウンドインスタジオ)(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)、Shangri-la inc. (STUDIO SHANGRI-LA)(2-4,9,10,21,26,30,32,41,42,48-50)、无音区杜比全景声棚(2)\n录音-录音师：立石佑太(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)、込山拓哉(2,48)\n录音-录音承办人：里見勉(2-5,9,10,14,17,21,22,26,29-32,35,41,42,48-50)\n录音-录音监督：猫虚Sonn(2-5,9,17,21,22,26,29-32,35,41,42,48-50)\ncustom-谱务：Kei(2,3,9,10,21,26,30,32,41,48-50)、唐书经(4,22,41,50)、劣白Leo(5,31,35,42)、Sakuma遙(14)、任秋实(17)、Kausz(18,28,29)、吴子湛(29)\ncustom-录音监督：猫虚Sonn(10,14)\ncustom-监制：jixwang (王谢波)(45)"
   },
   "subjectId": 740956,
   "_meta": {
     "submittedBy": "781929",
     "submittedUserGroup": 11,
-    "submittedAt": "2026-12-22T10:30:48.209Z"
+    "submittedAt": "2026-12-22T10:37:37.087Z"
   }
 }
