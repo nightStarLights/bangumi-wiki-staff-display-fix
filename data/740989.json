@@ -1,0 +1,77 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:86431",
+          "text": "明石缪"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11054",
+          "text": "Lemm"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11054",
+          "text": "Lemm"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:11054",
+          "text": "Lemm"
+        }
+      }
+    ],
+    "mixing": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "440"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "440"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "楠麻"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：明石缪\n作词：Lemm\n作曲：Lemm\n编曲：Lemm\n混音：440\n母带制作：440\n插图：楠麻"
+  },
+  "subjectId": 740989,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-22T12:57:24.697Z"
+  }
+}
