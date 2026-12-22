@@ -1,0 +1,43 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "custom-出品": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "鸣潮先约电台"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "鸣潮先约电台"
+        }
+      }
+    ],
+    "producer": [
+      {
+        "parts": [
+          {
+            "ref": "p:67734",
+            "text": "jixwang"
+          },
+          " (监制)"
+        ]
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人-监制：jixwang (王谢波)\n艺术家：鸣潮先约电台\ncustom-出品：鸣潮先约电台"
+  },
+  "subjectId": 740956,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-22T09:21:47.624Z"
+  }
+}
