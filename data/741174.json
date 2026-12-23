@@ -1,0 +1,100 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:89314",
+          "text": "THE LUV BUGS"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104631",
+          "text": "■37"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "sekai"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:89314",
+          "text": "THE LUV BUGS"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104631",
+          "text": "■37"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104631",
+          "text": "■37"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104631",
+          "text": "■37"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "sekai"
+        }
+      }
+    ],
+    "mixing": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104631",
+          "text": "■37"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104631",
+          "text": "■37"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：THE LUV BUGS、■37、sekai\n作词：■37\n作曲：■37\n编曲：■37\n声乐：sekai\n混音：■37\n母带制作：■37\n厂牌：THE LUV BUGS"
+  },
+  "subjectId": 741174,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-23T12:24:38.551Z"
+  }
+}
