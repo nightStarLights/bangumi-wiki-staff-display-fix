@@ -1,0 +1,258 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55292",
+            "text": "クレハリュウイチ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55292",
+            "text": "クレハリュウイチ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55292",
+            "text": "クレハリュウイチ"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55292",
+            "text": "クレハリュウイチ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55292",
+            "text": "クレハリュウイチ"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:55292",
+            "text": "クレハリュウイチ"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41327",
+            "text": "DÉ DÉ MOUSE"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41327",
+            "text": "DÉ DÉ MOUSE"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41327",
+            "text": "DÉ DÉ MOUSE"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avec Avec"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avec Avec"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avec Avec"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ハガユータ"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "ハガユータ"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "伊藤圭汰"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "伊藤圭汰"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "lyricist": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "yacco"
+            },
+            "(from tee tea,DURDN)"
+          ]
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:87939",
+            "text": "tee tea"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "parts": [
+            {
+              "ref": "p:87940",
+              "text": "SHINTA"
+            },
+            "(from tee tea,DURDN)"
+          ]
+        }
+      ]
+    },
+    "1.13": {
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:41327",
+            "text": "DÉ DÉ MOUSE"
+          }
+        }
+      ]
+    },
+    "1.14": {
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Avec Avec"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:61546",
+          "text": "HACHI"
+        }
+      }
+    ],
+    "声乐": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:61546",
+          "text": "HACHI"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "お庭"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:70877",
+          "text": "RK Music"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：HACHI\n作词：クレハリュウイチ (Ryuichi Kureha)(1,3)、《DÉ DÉ MOUSE》(2)、Avec Avec(4)、ハガユータ(5)、yacco(from tee tea,DURDN)(6)\n作曲：クレハリュウイチ (Ryuichi Kureha)(1,3)、《DÉ DÉ MOUSE》(2)、Avec Avec(4)、ハガユータ(5)、伊藤圭汰(5)、tee tea(6)\n编曲：クレハリュウイチ (Ryuichi Kureha)(1,3)、《DÉ DÉ MOUSE》(2,13)、Avec Avec(4,14)、伊藤圭汰(5)、SHINTA(from tee tea,DURDN)(6)\n声乐：HACHI\n插图：お庭\n厂牌：《RK Music》"
+  },
+  "subjectId": 741097,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-23T06:10:45.145Z"
+  }
+}
