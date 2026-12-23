@@ -1,0 +1,68 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "cv_credit",
+        "character": "夜河世界",
+        "cv": {
+          "ref": "p:41183",
+          "text": "ヰ世界情緒"
+        }
+      },
+      {
+        "type": "cv_credit",
+        "character": "× 朝主派流",
+        "cv": {
+          "ref": "p:41184",
+          "text": "春猿火"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "PHENOMENON RECORD"
+        }
+      }
+    ],
+    "composer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:55848",
+          "text": "MIMI"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:55848",
+          "text": "MIMI"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:55848",
+          "text": "MIMI"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：夜河世界(CV.ヰ世界情緒)、《× 朝主派流》(CV.春猿火)\n作词：MIMI\n作曲：MIMI\n编曲：MIMI\n厂牌：PHENOMENON RECORD"
+  },
+  "subjectId": 741173,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-23T12:14:21.735Z"
+  }
+}
