@@ -1,0 +1,290 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "iru"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "iru"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:103960",
+            "text": "JULLII"
+          }
+        }
+      ],
+      "vocaledit": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "蒼井/BLUE"
+          }
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "蒼井/BLUE"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "iru"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "iru"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ],
+      "vocaledit": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "蒼井/BLUE"
+          }
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "蒼井/BLUE"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "custom-台本": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ],
+      "custom-編集": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "custom-台本": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ],
+      "custom-編集": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "custom-台本": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ],
+      "custom-編集": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "custom-台本": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ],
+      "custom-編集": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "narration": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "narration": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:103960",
+            "text": "JULLII"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "narration": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:68964",
+            "text": "ななきなな"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104113",
+          "text": "AMELTY"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:44655",
+          "text": "乃花こより"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:103960",
+          "text": "JULLII"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:68964",
+          "text": "ななきなな"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "sleep"
+        }
+      },
+      {
+        "parts": [
+          {
+            "ref": "p:68964",
+            "text": "ななきなな"
+          },
+          " (SD Illustration)"
+        ]
+      }
+    ],
+    "design": [
+      {
+        "parts": [
+          {
+            "ref": "p:44655",
+            "text": "乃花こより"
+          },
+          " (Jacket Design)"
+        ]
+      }
+    ],
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:104113",
+          "text": "AMELTY"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：AMELTY\n艺术家：AMELTY、乃花こより、JULLII、ななきなな\n作词：JULLII(1)、乃花こより(2)\n作曲：iru(1,2)\n编曲：iru(1,2)\n混音：《蒼井/BLUE》(1,2)\n插图：sleep\n插图-SD Illustration：ななきなな\n人声编辑：《蒼井/BLUE》(1,2)\n设计-Jacket Design：乃花こより\ncustom-台本：乃花こより(3-6)\ncustom-編集：乃花こより(3-6)\n念白/旁白：乃花こより(7)、JULLII(8)、ななきなな(9)"
+  },
+  "subjectId": 741354,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-24T11:09:28.819Z"
+  }
+}
