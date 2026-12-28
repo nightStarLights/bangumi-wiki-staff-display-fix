@@ -1,0 +1,112 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:100847",
+            "text": "Nevia"
+          }
+        }
+      ],
+      "instrument": [
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": null,
+            "text": "任正委"
+          },
+          "inst": "竹笛"
+        },
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": null,
+            "text": "柴昀喆"
+          },
+          "inst": "二胡"
+        }
+      ]
+    },
+    "1.2": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:56423",
+            "text": "VeetaCrush"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:95559",
+            "text": "HJLL"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:83769",
+            "text": "Polymath9"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:95559",
+            "text": "HJLL"
+          }
+        }
+      ],
+      "instrument": [
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": null,
+            "text": "李守成"
+          },
+          "inst": "唢呐"
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "custom-制作": [
+      {
+        "parts": [
+          {
+            "ref": null,
+            "text": "深空之眼"
+          },
+          " & ",
+          {
+            "ref": "p:99375",
+            "text": "Dash Sound"
+          },
+          " & ",
+          {
+            "ref": "p:106407",
+            "text": "勇仕音频"
+          }
+        ]
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "作曲：Nevia(1)、VeetaCrush(2)、HJLL(3)、Polymath9(3)\n编曲：HJLL(3)\n乐器-竹笛：任正委(1)\n乐器-二胡：柴昀喆(1)\n乐器-唢呐：李守成(3)\ncustom-制作：深空之眼 & Dash Sound & 勇仕音频"
+  },
+  "subjectId": 742636,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-28T17:23:47.527Z"
+  }
+}
