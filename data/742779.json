@@ -1,0 +1,126 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:29206",
+            "text": "SPACELECTRO"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:29206",
+            "text": "SPACELECTRO"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:29206",
+            "text": "SPACELECTRO"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:29206",
+            "text": "SPACELECTRO"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:29206",
+            "text": "SPACELECTRO"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:29206",
+            "text": "SPACELECTRO"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:29206",
+          "text": "SPACELECTRO"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:29206",
+          "text": "SPACELECTRO"
+        }
+      }
+    ],
+    "mastering": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:29206",
+          "text": "SPACELECTRO"
+        }
+      }
+    ],
+    "design": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:29206",
+          "text": "SPACELECTRO"
+        }
+      }
+    ],
+    "illustrator": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "ちくわさび"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：SPACELECTRO (Spacelectro)\n艺术家：SPACELECTRO (Spacelectro)(1-6)\n母带制作：SPACELECTRO (Spacelectro)\n插图：ちくわさび\n厂牌：SPACELECTRO (Spacelectro)\n设计：SPACELECTRO (Spacelectro)"
+  },
+  "subjectId": 742779,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-29T16:19:43.439Z"
+  }
+}
