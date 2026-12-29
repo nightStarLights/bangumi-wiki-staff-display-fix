@@ -1,0 +1,32 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:8272",
+          "text": "Clean Tears"
+        }
+      }
+    ],
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:9305",
+          "text": "S.C.X"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：Clean Tears\n厂牌：S.C.X"
+  },
+  "subjectId": 742780,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-29T16:23:06.692Z"
+  }
+}
