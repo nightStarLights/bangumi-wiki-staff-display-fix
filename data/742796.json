@@ -1,0 +1,23 @@
+{
+  "trackCredits": {},
+  "epinfo": {
+    "custom-出品": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Vesper Sound"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "custom-出品：Vesper Sound"
+  },
+  "subjectId": 742796,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-29T17:50:15.141Z"
+  }
+}
