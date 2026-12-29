@@ -1,0 +1,255 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6625",
+            "text": "nomico"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6280",
+            "text": "綾倉盟"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6277",
+            "text": "美里"
+          }
+        }
+      ],
+      "声乐": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6625",
+            "text": "nomico"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6280",
+            "text": "綾倉盟"
+          }
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6277",
+            "text": "美里"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.3": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.4": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.6": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.7": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.8": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.9": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.10": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.11": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.12": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.13": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.14": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.15": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    },
+    "1.16": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:6965",
+            "text": "Masayoshi Minoshima"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:6442",
+          "text": "Alstroemeria Records"
+        }
+      }
+    ],
+    "arranger": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:6965",
+          "text": "Masayoshi Minoshima"
+        }
+      }
+    ],
+    "lyricist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:6280",
+          "text": "綾倉盟"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：nomico (のみこ)(1)、綾倉盟(1)、美里(1)、Masayoshi Minoshima(2-16)\n作词：綾倉盟\n编曲：Masayoshi Minoshima\n声乐：nomico (のみこ)(1)、綾倉盟(1)、美里(1)\n厂牌：Alstroemeria Records"
+  },
+  "subjectId": 742785,
+  "_meta": {
+    "submittedBy": "459115",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-29T16:37:12.464Z"
+  }
+}
