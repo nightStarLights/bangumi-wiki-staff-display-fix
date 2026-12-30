@@ -1,0 +1,496 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "声乐": [
+        {
+          "type": "cv_credit",
+          "character": "侦探 (主唱)",
+          "cv": {
+            "ref": "p:30858",
+            "text": "長谷川育美"
+          }
+        }
+      ],
+      "lyricist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:9924",
+            "text": "藤林聖子"
+          }
+        }
+      ],
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:91284",
+            "text": "立崎レイン"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": "p:91284",
+              "text": "立崎レイン"
+            },
+            " (电声乐队编曲)"
+          ]
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": "p:39932",
+              "text": "陈致逸"
+            },
+            " (弦乐编曲)"
+          ]
+        }
+      ],
+      "instrument": [
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": "p:63070",
+            "text": "国际首席爱乐乐团"
+          },
+          "inst": "弦乐"
+        },
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": "p:91284",
+            "text": "立崎レイン"
+          },
+          "inst": "电吉他"
+        },
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": "p:91284",
+            "text": "立崎レイン"
+          },
+          "inst": "电贝司"
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Junichiro Fujinami"
+          }
+        }
+      ],
+      "mastering": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "Hiromichi “Tucky” Takiguchi"
+            },
+            " (母带工程师)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "Tucky’s Mastering"
+            },
+            " (母带工作室)"
+          ]
+        }
+      ],
+      "chorus": [
+        {
+          "type": "cv_credit",
+          "character": "侦探 (和声伴唱)",
+          "cv": {
+            "ref": "p:30858",
+            "text": "長谷川育美"
+          }
+        }
+      ],
+      "vocaledit": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "徐威"
+          }
+        }
+      ],
+      "vocaldirection": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "KEN IIJIMA"
+          }
+        }
+      ],
+      "custom-和声伴唱设计": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "陈俊"
+          }
+        }
+      ],
+      "recording": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "董方昱"
+            },
+            " (录音工程师)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "九紫天诚录音棚"
+            },
+            " (录音棚)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "李朋"
+            },
+            " (弦乐录音统筹)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "TOSHIYUKI BABA"
+            },
+            " (人声录音监督)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "ATSUSHI HATTORI"
+            },
+            " (人声录音工程师)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "ONKYO HAISU"
+            },
+            " (人声录音棚)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "S.E.N.S. Company"
+            },
+            " (人声录音统筹)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "薛盛"
+            },
+            " (录音统筹)"
+          ]
+        }
+      ],
+      "custom-歌手甄选": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "SomeMightSay"
+          }
+        }
+      ],
+      "custom-制作统筹": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "SomeMightSay"
+          }
+        }
+      ],
+      "custom-翻译": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "REIKA FUJIWARA"
+          }
+        }
+      ],
+      "custom-音频编辑": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "陈俊"
+          }
+        }
+      ]
+    },
+    "1.2": {
+      "composer": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        }
+      ],
+      "arranger": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:91284",
+            "text": "立崎レイン"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": "p:91284",
+              "text": "立崎レイン"
+            },
+            " (电声乐队编曲)"
+          ]
+        },
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:39932",
+            "text": "陈致逸"
+          }
+        },
+        {
+          "parts": [
+            {
+              "ref": "p:39932",
+              "text": "陈致逸"
+            },
+            " (弦乐编曲)"
+          ]
+        }
+      ],
+      "instrument": [
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": "p:63070",
+            "text": "国际首席爱乐乐团"
+          },
+          "inst": "弦乐"
+        },
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": "p:91284",
+            "text": "立崎レイン"
+          },
+          "inst": "电吉他"
+        },
+        {
+          "type": "instrument_credit",
+          "person": {
+            "ref": "p:91284",
+            "text": "立崎レイン"
+          },
+          "inst": "电贝司"
+        }
+      ],
+      "mixing": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "Junichiro Fujinami"
+          }
+        }
+      ],
+      "mastering": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "Hiromichi \"Tucky\" Takiguchi"
+            },
+            " (母带工程师)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "Tucky’s Mastering"
+            },
+            " (母带工作室)"
+          ]
+        }
+      ],
+      "custom-和声伴唱设计": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "陈俊"
+          }
+        }
+      ],
+      "recording": [
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "董方昱"
+            },
+            " (录音工程师)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "九紫天诚录音棚"
+            },
+            " (录音棚)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "李朋"
+            },
+            " (弦乐录音统筹)"
+          ]
+        },
+        {
+          "parts": [
+            {
+              "ref": null,
+              "text": "薛盛"
+            },
+            " (录音统筹)"
+          ]
+        }
+      ],
+      "custom-音频编辑": [
+        {
+          "type": "person",
+          "person": {
+            "ref": null,
+            "text": "陈俊"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "producer": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:39932",
+          "text": "陈致逸"
+        }
+      }
+    ],
+    "custom-制作": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:75579",
+          "text": "音序文化"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:75579",
+          "text": "陈致逸音乐工作室"
+        }
+      }
+    ],
+    "custom-发行": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:32263",
+          "text": "乐元素"
+        }
+      },
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:75579",
+          "text": "音序文化"
+        }
+      }
+    ],
+    "custom-出品": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "白银之城"
+        }
+      }
+    ],
+    "artist": [
+      {
+        "type": "person",
+        "person": {
+          "ref": null,
+          "text": "Vesper Sound"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "制作人：陈致逸\n艺术家：Vesper Sound\n作词：藤林聖子(1)\n作曲：陈致逸(1,2)\n编曲：立崎レイン(1,2)、陈致逸(1,2)\n编曲-电声乐队编曲：立崎レイン(1,2)\n编曲-弦乐编曲：陈致逸(1,2)\n声乐-主唱：侦探(CV.長谷川育美)(1)\n乐器-弦乐：国际首席爱乐乐团(1,2)\n乐器-电吉他：立崎レイン(1,2)\n乐器-电贝司：立崎レイン(1,2)\n混音：Junichiro Fujinami(1,2)\n母带制作-母带工程师：《Hiromichi “Tucky” Takiguchi》(1)、《Hiromichi \"Tucky\" Takiguchi》(2)\n母带制作-母带工作室：《Tucky’s Mastering》(1,2)\n和声-和声伴唱：侦探(CV.長谷川育美)(1)\n人声编辑：徐威(1)\n人声指导：KEN IIJIMA(1)\ncustom-制作：音序文化、陈致逸音乐工作室 (音序文化)\ncustom-发行：乐元素 (Happy Elements)、音序文化\ncustom-出品：白银之城\ncustom-和声伴唱设计：陈俊(1,2)\n录音-录音工程师：董方昱(1,2)\n录音-录音棚：《九紫天诚录音棚》(1,2)\n录音-弦乐录音统筹：李朋(1,2)\n录音-人声录音监督：TOSHIYUKI BABA(1)\n录音-人声录音工程师：ATSUSHI HATTORI(1)\n录音-人声录音棚：ONKYO HAISU(1)\n录音-人声录音统筹：《S.E.N.S. Company》(1)\ncustom-歌手甄选：SomeMightSay(1)\ncustom-制作统筹：SomeMightSay(1)\ncustom-翻译：REIKA FUJIWARA(1)\n录音-录音统筹：薛盛(1,2)\ncustom-音频编辑：陈俊(1,2)"
+  },
+  "subjectId": 742985,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-30T16:22:19.022Z"
+  }
+}
