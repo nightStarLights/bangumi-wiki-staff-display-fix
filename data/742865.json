@@ -1,0 +1,48 @@
+{
+  "trackCredits": {
+    "1.1": {
+      "artist": [
+        {
+          "parts": [
+            {
+              "ref": "p:36416",
+              "text": "小野道"
+            },
+            "ono"
+          ]
+        }
+      ]
+    },
+    "1.2": {
+      "artist": [
+        {
+          "type": "person",
+          "person": {
+            "ref": "p:100562",
+            "text": "dDedalus"
+          }
+        }
+      ]
+    }
+  },
+  "epinfo": {
+    "label": [
+      {
+        "type": "person",
+        "person": {
+          "ref": "p:100560",
+          "text": "STELLA SORA RECORDS"
+        }
+      }
+    ]
+  },
+  "rawPatches": {
+    "editor": "艺术家：小野道ono (小野道)(1)、dDedalus(2)\n厂牌：STELLA SORA RECORDS"
+  },
+  "subjectId": 742865,
+  "_meta": {
+    "submittedBy": "781929",
+    "submittedUserGroup": 11,
+    "submittedAt": "2026-12-30T06:52:51.586Z"
+  }
+}
